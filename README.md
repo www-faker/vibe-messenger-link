@@ -1,9 +1,9 @@
 # 💬 Vibe Messenger
 
 <!-- LINK:START -->
-🟢 **Vibe Messenger is online:** **[sugar-ruby-recognition-miscellaneous.trycloudflare.com](https://sugar-ruby-recognition-miscellaneous.trycloudflare.com)**
+🔴 **Vibe Messenger is offline right now.** Check back later: the new link will appear here as soon as it's back.
 
-<sub>Updated automatically 2 Dec 2026, 18:34. The address changes every time the server restarts, so always come here for the latest one.</sub>
+<sub>Updated automatically 2 Dec 2026, 18:51.</sub>
 <!-- LINK:END -->
 
 ---
