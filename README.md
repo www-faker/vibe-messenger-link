@@ -1,9 +1,9 @@
 # 💬 Vibe Messenger
 
 <!-- LINK:START -->
-🟢 **Vibe Messenger is online:** **[alliance-memory-fits-viewer.trycloudflare.com](https://alliance-memory-fits-viewer.trycloudflare.com)**
+🟢 **Vibe Messenger is online:** **[reno-basename-communist-fits.trycloudflare.com](https://reno-basename-communist-fits.trycloudflare.com)**
 
-<sub>Updated automatically 2 Dec 2026, 18:52. The address changes every time the server restarts, so always come here for the latest one.</sub>
+<sub>Updated automatically 2 Dec 2026, 19:02. The address changes every time the server restarts, so always come here for the latest one.</sub>
 <!-- LINK:END -->
 
 ---
