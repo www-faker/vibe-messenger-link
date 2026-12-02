@@ -1,9 +1,9 @@
 # 💬 Vibe Messenger
 
 <!-- LINK:START -->
-🔴 **Vibe Messenger is offline right now.** Check back later: the new link will appear here as soon as it's back.
+🟢 **Vibe Messenger is online:** **[alliance-memory-fits-viewer.trycloudflare.com](https://alliance-memory-fits-viewer.trycloudflare.com)**
 
-<sub>Updated automatically 2 Dec 2026, 18:51.</sub>
+<sub>Updated automatically 2 Dec 2026, 18:52. The address changes every time the server restarts, so always come here for the latest one.</sub>
 <!-- LINK:END -->
 
 ---
