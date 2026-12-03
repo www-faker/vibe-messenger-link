@@ -1,9 +1,9 @@
 # 💬 Vibe Messenger
 
 <!-- LINK:START -->
-🟢 **Vibe Messenger is online:** **[coalition-temporary-advancement-diabetes.trycloudflare.com](https://coalition-temporary-advancement-diabetes.trycloudflare.com)**
+🔴 **Vibe Messenger is offline right now.** Check back later: the new link will appear here as soon as it's back.
 
-<sub>Updated automatically 3 Dec 2026, 16:09. The address changes every time the server restarts, so always come here for the latest one.</sub>
+<sub>Updated automatically 3 Dec 2026, 20:11.</sub>
 <!-- LINK:END -->
 
 ---
