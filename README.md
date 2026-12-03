@@ -1,9 +1,9 @@
 # 💬 Vibe Messenger
 
 <!-- LINK:START -->
-🔴 **Vibe Messenger is offline right now.** Check back later: the new link will appear here as soon as it's back.
+🟢 **Vibe Messenger is online:** **[discusses-muslim-drink-mac.trycloudflare.com](https://discusses-muslim-drink-mac.trycloudflare.com)**
 
-<sub>Updated automatically 3 Dec 2026, 20:11.</sub>
+<sub>Updated automatically 3 Dec 2026, 20:11. The address changes every time the server restarts, so always come here for the latest one.</sub>
 <!-- LINK:END -->
 
 ---
