@@ -1,9 +1,9 @@
 # 💬 Vibe Messenger
 
 <!-- LINK:START -->
-🟢 **Vibe Messenger is online:** **[journey-late-firewall-slides.trycloudflare.com](https://journey-late-firewall-slides.trycloudflare.com)**
+🟢 **Vibe Messenger is online:** **[convertible-saints-cedar-july.trycloudflare.com](https://convertible-saints-cedar-july.trycloudflare.com)**
 
-<sub>Updated automatically 3 Dec 2026, 15:03. The address changes every time the server restarts, so always come here for the latest one.</sub>
+<sub>Updated automatically 3 Dec 2026, 15:32. The address changes every time the server restarts, so always come here for the latest one.</sub>
 <!-- LINK:END -->
 
 ---
