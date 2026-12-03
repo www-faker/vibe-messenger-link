@@ -1,9 +1,9 @@
 # 💬 Vibe Messenger
 
 <!-- LINK:START -->
-🔴 **Vibe Messenger is offline right now.** Check back later: the new link will appear here as soon as it's back.
+🟢 **Vibe Messenger is online:** **[composite-disclaimers-immunology-retired.trycloudflare.com](https://composite-disclaimers-immunology-retired.trycloudflare.com)**
 
-<sub>Updated automatically 3 Dec 2026, 15:32.</sub>
+<sub>Updated automatically 3 Dec 2026, 15:32. The address changes every time the server restarts, so always come here for the latest one.</sub>
 <!-- LINK:END -->
 
 ---
