@@ -1,9 +1,9 @@
 # 💬 Vibe Messenger
 
 <!-- LINK:START -->
-🟢 **Vibe Messenger is online:** **[reno-basename-communist-fits.trycloudflare.com](https://reno-basename-communist-fits.trycloudflare.com)**
+🟢 **Vibe Messenger is online:** **[journey-late-firewall-slides.trycloudflare.com](https://journey-late-firewall-slides.trycloudflare.com)**
 
-<sub>Updated automatically 2 Dec 2026, 19:02. The address changes every time the server restarts, so always come here for the latest one.</sub>
+<sub>Updated automatically 3 Dec 2026, 15:03. The address changes every time the server restarts, so always come here for the latest one.</sub>
 <!-- LINK:END -->
 
 ---
