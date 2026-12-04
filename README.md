@@ -7,7 +7,7 @@
 <!-- LINK:END -->
 
 <!-- STAGE:START -->
-🧪 Test version (stage) is offline right now.
+🧪 **Test version (stage, newest features, may break):** [apparatus-stranger-downloadable-indicated.trycloudflare.com](https://apparatus-stranger-downloadable-indicated.trycloudflare.com)
 
 <sub>Updated automatically 4 Dec 2026, 13:39.</sub>
 <!-- STAGE:END -->
