@@ -7,9 +7,9 @@
 <!-- LINK:END -->
 
 <!-- STAGE:START -->
-🧪 **Test version (stage, newest features, may break):** [catalogs-shows-bottle-quebec.trycloudflare.com](https://catalogs-shows-bottle-quebec.trycloudflare.com)
+🧪 Test version (stage) is offline right now.
 
-<sub>Updated automatically 4 Dec 2026, 21:47.</sub>
+<sub>Updated automatically 4 Dec 2026, 21:51.</sub>
 <!-- STAGE:END -->
 
 ---
