@@ -6,6 +6,12 @@
 <sub>Updated automatically 4 Dec 2026, 12:44. The address changes every time the server restarts, so always come here for the latest one.</sub>
 <!-- LINK:END -->
 
+<!-- STAGE:START -->
+🧪 **Test version (stage, newest features, may break):** [lead-patent-mayor-sound.trycloudflare.com](https://lead-patent-mayor-sound.trycloudflare.com)
+
+<sub>Updated automatically 4 Dec 2026, 13:33.</sub>
+<!-- STAGE:END -->
+
 ---
 
 The messenger runs on a home PC, and its address changes every time it restarts.
