@@ -7,9 +7,9 @@
 <!-- LINK:END -->
 
 <!-- STAGE:START -->
-🧪 **Test version (stage, newest features, may break):** [lead-patent-mayor-sound.trycloudflare.com](https://lead-patent-mayor-sound.trycloudflare.com)
+🧪 Test version (stage) is offline right now.
 
-<sub>Updated automatically 4 Dec 2026, 13:33.</sub>
+<sub>Updated automatically 4 Dec 2026, 13:34.</sub>
 <!-- STAGE:END -->
 
 ---
