@@ -7,9 +7,9 @@
 <!-- LINK:END -->
 
 <!-- STAGE:START -->
-🧪 Test version (stage) is offline right now.
+🧪 **Test version (stage, newest features, may break):** [coding-corporations-equal-cab.trycloudflare.com](https://coding-corporations-equal-cab.trycloudflare.com)
 
-<sub>Updated automatically 4 Dec 2026, 14:41.</sub>
+<sub>Updated automatically 4 Dec 2026, 17:25.</sub>
 <!-- STAGE:END -->
 
 ---
