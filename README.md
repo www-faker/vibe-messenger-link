@@ -7,9 +7,9 @@
 <!-- LINK:END -->
 
 <!-- STAGE:START -->
-🧪 **Test version (stage, newest features, may break):** [employment-trained-arlington-coral.trycloudflare.com](https://employment-trained-arlington-coral.trycloudflare.com)
+🧪 **Test version (stage, newest features, may break):** [catalogs-shows-bottle-quebec.trycloudflare.com](https://catalogs-shows-bottle-quebec.trycloudflare.com)
 
-<sub>Updated automatically 4 Dec 2026, 17:50.</sub>
+<sub>Updated automatically 4 Dec 2026, 21:47.</sub>
 <!-- STAGE:END -->
 
 ---
