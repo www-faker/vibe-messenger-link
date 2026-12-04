@@ -7,7 +7,7 @@
 <!-- LINK:END -->
 
 <!-- STAGE:START -->
-🧪 Test version (stage) is offline right now.
+🧪 **Test version (stage, newest features, may break):** [briefs-normally-cio-reverse.trycloudflare.com](https://briefs-normally-cio-reverse.trycloudflare.com)
 
 <sub>Updated automatically 4 Dec 2026, 13:40.</sub>
 <!-- STAGE:END -->
