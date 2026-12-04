@@ -7,7 +7,7 @@
 <!-- LINK:END -->
 
 <!-- STAGE:START -->
-🧪 Test version (stage) is offline right now.
+🧪 **Test version (stage, newest features, may break):** [george-worcester-cruise-programmers.trycloudflare.com](https://george-worcester-cruise-programmers.trycloudflare.com)
 
 <sub>Updated automatically 4 Dec 2026, 14:14.</sub>
 <!-- STAGE:END -->
