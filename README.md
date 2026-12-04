@@ -7,9 +7,9 @@
 <!-- LINK:END -->
 
 <!-- STAGE:START -->
-🧪 **Test version (stage, newest features, may break):** [message-warranty-evidence-permission.trycloudflare.com](https://message-warranty-evidence-permission.trycloudflare.com)
+🧪 Test version (stage) is offline right now.
 
-<sub>Updated automatically 4 Dec 2026, 14:11.</sub>
+<sub>Updated automatically 4 Dec 2026, 14:14.</sub>
 <!-- STAGE:END -->
 
 ---
