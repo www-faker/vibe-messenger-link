@@ -7,9 +7,9 @@
 <!-- LINK:END -->
 
 <!-- STAGE:START -->
-🧪 **Test version (stage, newest features, may break):** [tested-invited-schools-rover.trycloudflare.com](https://tested-invited-schools-rover.trycloudflare.com)
+🧪 Test version (stage) is offline right now.
 
-<sub>Updated automatically 4 Dec 2026, 13:35.</sub>
+<sub>Updated automatically 4 Dec 2026, 13:39.</sub>
 <!-- STAGE:END -->
 
 ---
