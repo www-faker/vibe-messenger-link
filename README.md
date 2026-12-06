@@ -7,7 +7,7 @@
 <!-- LINK:END -->
 
 <!-- STAGE:START -->
-🧪 Test version (stage) is offline right now.
+🧪 **Test version (stage, newest features, may break):** [institution-appears-emission-distributed.trycloudflare.com](https://institution-appears-emission-distributed.trycloudflare.com)
 
 <sub>Updated automatically 6 Dec 2026, 14:35.</sub>
 <!-- STAGE:END -->
