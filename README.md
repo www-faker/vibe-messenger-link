@@ -7,9 +7,9 @@
 <!-- LINK:END -->
 
 <!-- STAGE:START -->
-🧪 **Test version (stage, newest features, may break):** [worship-cradle-corporations-cups.trycloudflare.com](https://worship-cradle-corporations-cups.trycloudflare.com)
+🧪 Test version (stage) is offline right now.
 
-<sub>Updated automatically 6 Dec 2026, 11:21.</sub>
+<sub>Updated automatically 6 Dec 2026, 14:35.</sub>
 <!-- STAGE:END -->
 
 ---
