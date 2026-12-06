@@ -7,9 +7,9 @@
 <!-- LINK:END -->
 
 <!-- STAGE:START -->
-🧪 Test version (stage) is offline right now.
+🧪 **Test version (stage, newest features, may break):** [vibe-messenger-stage.vibechat-app.workers.dev](https://vibe-messenger-stage.vibechat-app.workers.dev)
 
-<sub>Updated automatically 6 Dec 2026, 15:30.</sub>
+<sub>Updated automatically 6 Dec 2026, 15:31.</sub>
 <!-- STAGE:END -->
 
 ---
