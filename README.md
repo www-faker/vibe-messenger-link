@@ -7,9 +7,9 @@
 <!-- LINK:END -->
 
 <!-- STAGE:START -->
-🧪 **Test version (stage, newest features, may break):** [vibe-messenger-stage.vibechat-app.workers.dev](https://vibe-messenger-stage.vibechat-app.workers.dev)
+🧪 **Test version (stage, newest features, may break):** [earliest-wait-morgan-performer.trycloudflare.com](https://earliest-wait-morgan-performer.trycloudflare.com)
 
-<sub>Updated automatically 6 Dec 2026, 15:31.</sub>
+<sub>Updated automatically 28 Dec 2026, 12:56.</sub>
 <!-- STAGE:END -->
 
 ---
