@@ -1,9 +1,9 @@
 # 💬 Vibe Messenger
 
 <!-- LINK:START -->
-🟢 **Vibe Messenger is online:** **[vibe-messenger.vibechat-app.workers.dev](https://vibe-messenger.vibechat-app.workers.dev)**
+🔴 **Vibe Messenger is offline right now.** Check back later: the new link will appear here as soon as it's back.
 
-<sub>Updated automatically 28 Dec 2026, 10:05. The address changes every time the server restarts, so always come here for the latest one.</sub>
+<sub>Updated automatically 28 Dec 2026, 11:45.</sub>
 <!-- LINK:END -->
 
 <!-- STAGE:START -->
